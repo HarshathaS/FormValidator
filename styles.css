@@ -1,0 +1,93 @@
+.container {
+   width: 320px;
+  height: auto;
+  margin: 80px auto;
+  padding: 2rem;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: sans-serif;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+
+.form-control{
+    display: flex;
+  flex-direction: column;
+}
+
+.form-control label {
+    margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.form-control input {
+    padding: 0.6rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+    
+}
+
+small{
+    color:red;
+}
+
+button{
+    padding:0.6rem 1rem;
+    background-color: blue;
+    color:wheat;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+.error-box {
+  position: fixed;
+  top: 20px;
+  right: 30px;
+  background-color: #ff4d4f;
+  color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 999;
+  max-width: 300px;
+  animation: fadeIn 0.3s ease-in;
+}
+
+.error-box h3 {
+  margin-top: 0;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.error-box ul {
+  padding-left: 2rem;
+  margin: 0;
+}
+
+.error-box li {
+  font-size: 0.9rem;
+}
+
+/* ✨ Optional fade-in effect */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
